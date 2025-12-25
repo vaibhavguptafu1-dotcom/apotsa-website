@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #2b2629;
+  color: #fff;
+}
+
+/* NAV */
+.navbar {
+  position: fixed;
+  top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 100;
+}
+
+.nav-inner {
+  background: #a7a5a2;
+  border-radius: 16px;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  padding: 160px 80px;
+}
+
+.badge {
+  background: #e0546b;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  margin-top: 20px;
+  font-size: 48px;
+  font-weight: 600;
+}
+
+.subtext {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #bcbcbc;
+}
+
+/* SECTIONS */
+.about, .team, .contact {
+  background: #f4f1ee;
+  color: #222;
+  padding: 120px 80px;
+}
+
+.section-pill {
+  background: #1d5eff;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.about h2,
+.team h2,
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  max-width: 520px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* TEAM */
+.team-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.arrow {
+  font-size: 32px;
+  cursor: pointer;
+  color: #999;
+}
+
+.member {
+  text-align: center;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #d8d6d3;
+  margin-bottom: 12px;
+}
+
+.member h4 {
+  font-size: 14px;
+}
+
+.member span {
+  font-size: 13px;
+  color: #ff6a00;
+}
+
+/* CONTACT */
+.subscribe {
+  margin-top: 30px;
+  display: flex;
+  gap: 12px;
+}
+
+.subscribe input {
+  padding: 12px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #999;
+}
+
+.subscribe button {
+  padding: 12px 20px;
+  background: #ff6a00;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background: #1d5eff;
+  color: #fff;
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.footer-links,
+.socials {
+  margin: 20px 0;
+}
+
+.footer-links a,
+.socials a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
